@@ -1,0 +1,26 @@
+{
+  "model": {
+    "vocab_size": 8192,
+    "max_seq_len": 256,
+    "dim": 256,
+    "num_layers": 6,
+    "num_heads": 8,
+    "ff_mult": 4,
+    "dropout": 0.1,
+    "memory_slots": 128,
+    "memory_heads": 4,
+    "memory_write_slots": 4,
+    "memory_decay": 0.99,
+    "memory_layer_interval": 2
+  },
+  "training": {
+    "epochs": 10,
+    "batch_size": 16,
+    "learning_rate": 3e-4,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "warmup_steps": 100,
+    "save_every": 500,
+    "log_every": 10
+  }
+}
