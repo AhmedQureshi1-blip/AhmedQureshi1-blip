@@ -124,7 +124,7 @@ def main() -> None:
     print(f"    Max age: {mb.ages.max().item():.4f}")
 
     print(f"\n{'='*60}")
-    print(f"  Demo complete!")
+    print("  Demo complete!")
     print(f"  Final training loss: {metrics['final_loss']:.4f}")
     print(f"  Total training time: {metrics['elapsed']:.1f}s")
     print(f"{'='*60}")

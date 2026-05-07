@@ -13,17 +13,15 @@ from __future__ import annotations
 
 import json
 import math
-import os
 import time
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
-from typing import Optional
 
 import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader
 
-from .model import MemoryLM, MemoryLMConfig
+from .model import MemoryLM
 
 
 @dataclass
@@ -130,14 +128,14 @@ class Trainer:
         t0 = time.time()
         history: list[dict] = []
 
-        print(f"╔══════════════════════════════════════════════════╗")
-        print(f"║          MemoryLM Training                      ║")
+        print("╔══════════════════════════════════════════════════╗")
+        print("║          MemoryLM Training                      ║")
         print(f"║  Parameters : {self.model.num_parameters():>12,}                  ║")
         print(f"║  Device     : {str(self.device):>12}                  ║")
         print(f"║  Epochs     : {cfg.epochs:>12}                  ║")
         print(f"║  Batch size : {cfg.batch_size:>12}                  ║")
         print(f"║  Memory slots: {self.model.config.memory_slots:>11}                  ║")
-        print(f"╚══════════════════════════════════════════════════╝")
+        print("╚══════════════════════════════════════════════════╝")
 
         for epoch in range(cfg.epochs):
             epoch_loss = 0.0

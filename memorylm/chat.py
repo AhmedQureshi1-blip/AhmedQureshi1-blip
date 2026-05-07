@@ -8,13 +8,11 @@ remembers context across conversations (turns), unlike any standard LLM.
 from __future__ import annotations
 
 import argparse
-import sys
 from pathlib import Path
-from typing import Optional
 
 import torch
 
-from .model import MemoryLM, MemoryLMConfig
+from .model import MemoryLM
 from .tokenizer import CharTokenizer, BPETokenizer
 
 
@@ -145,11 +143,11 @@ def interactive_chat(
     )
 
     print(f"\n{'='*60}")
-    print(f"  MemoryLM Interactive Chat")
+    print("  MemoryLM Interactive Chat")
     print(f"  Model params : {model.num_parameters():,}")
     print(f"  Memory slots : {model.config.memory_slots}")
     print(f"  Device       : {dev}")
-    print(f"  Commands     : /memory  /reset  /quit")
+    print("  Commands     : /memory  /reset  /quit")
     print(f"{'='*60}\n")
 
     while True:

@@ -8,7 +8,7 @@ sequences suitable for causal language-model training.
 from __future__ import annotations
 
 from pathlib import Path
-from typing import List, Optional, Union
+from typing import List, Union
 
 import torch
 from torch.utils.data import Dataset
