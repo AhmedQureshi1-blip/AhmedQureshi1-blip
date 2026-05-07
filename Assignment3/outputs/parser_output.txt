@@ -1,0 +1,74 @@
+AST: Global Declaration
+AST: Global Declaration
+AST: Global Declaration
+AST: Global Declaration
+AST: Less-Than Operation
+AST: Increment/Decrement
+AST: Expression Statement
+AST: GOTO Statement
+AST: Compound Statement
+AST: IF Statement
+AST: Greater-Than Operation
+AST: Assignment
+AST: Expression Statement
+AST: Multiply Operation
+AST: Assignment
+AST: Expression Statement
+AST: Compound Statement
+AST: Less-Than Operation
+AST: Assignment
+AST: Expression Statement
+AST: Multiply Operation
+AST: Assignment
+AST: Expression Statement
+AST: Compound Statement
+AST: Assignment
+AST: Expression Statement
+AST: Less-Than Operation
+AST: Kobanado Assignment
+AST: Expression Statement
+AST: Compound Statement
+AST: Assignment
+AST: Expression Statement
+AST: Compound Statement
+AST: IF-ELSE Statement
+AST: Compound Statement
+AST: IF-ELSE Statement
+AST: IF-ELSE Statement
+AST: Comparison Operation
+AST: Greater-Than Operation
+AST: Logical AND
+AST: Function Call
+AST: Expression Statement
+AST: Assignment
+AST: Expression Statement
+AST: Compound Statement
+AST: IF Statement
+AST: Return Statement
+AST: Function Call
+AST: Expression Statement
+AST: Label Statement
+AST: Unary Minus
+AST: Assignment
+AST: Expression Statement
+AST: Assignment
+AST: Expression Statement
+AST: Compound Statement
+AST: Function Definition
+AST: Multiple Variable Declaration
+AST: Address-Of
+AST: Address-Of
+AST: Function Call
+AST: Comparison Operation
+AST: Function Call
+AST: Assignment
+AST: Expression Statement
+AST: Break Statement
+AST: IF Statement
+AST: Compound Statement
+AST: WHILE Loop
+AST: Return Statement
+AST: Compound Statement
+AST: Function Definition
+
+Parsing Complete.

@@ -1,0 +1,17 @@
+digraph "CFG for 'main' function" {
+	label="CFG for 'main' function";
+
+	Node0x1001b770 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#dbdcde70",label="{%0:\l  %1 = alloca i32, align 4\l  %2 = alloca float, align 4\l  br label %3\l}"];
+	Node0x1001b770 -> Node0x1001b8f0;
+	Node0x1001b8f0 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870",label="{%3:\l3:                                                \l  %4 = call i32 (i8*, ...) @__isoc99_scanf(i8* noundef getelementptr inbounds\l... ([6 x i8], [6 x i8]* @.str.2, i64 0, i64 0), i32* noundef %1, float* noundef\l... %2)\l  %5 = icmp ne i32 %4, -1\l  br i1 %5, label %6, label %14\l|{<s0>T|<s1>F}}"];
+	Node0x1001b8f0:s0 -> Node0x1001bc30;
+	Node0x1001b8f0:s1 -> Node0x1001bc80;
+	Node0x1001bc30 [shape=record,color="#b70d28ff", style=filled, fillcolor="#bb1b2c70",label="{%6:\l6:                                                \l  %7 = load i32, i32* %1, align 4\l  %8 = load float, float* %2, align 4\l  %9 = call float @adjust_engine(i32 noundef %7, float noundef %8)\l  %10 = load i32, i32* @EMERGENCY_STOP, align 4\l  %11 = icmp ne i32 %10, 0\l  br i1 %11, label %12, label %13\l|{<s0>T|<s1>F}}"];
+	Node0x1001bc30:s0 -> Node0x1001c0b0;
+	Node0x1001bc30:s1 -> Node0x1001c100;
+	Node0x1001c0b0 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#b9d0f970",label="{%12:\l12:                                               \l  br label %14\l}"];
+	Node0x1001c0b0 -> Node0x1001bc80;
+	Node0x1001c100 [shape=record,color="#b70d28ff", style=filled, fillcolor="#bb1b2c70",label="{%13:\l13:                                               \l  br label %3, !llvm.loop !6\l}"];
+	Node0x1001c100 -> Node0x1001b8f0;
+	Node0x1001bc80 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#dbdcde70",label="{%14:\l14:                                               \l  ret i32 0\l}"];
+}
